@@ -6,8 +6,9 @@ This repository contains OpenAPI 3.1.0 specifications for UniFi Network and Prot
 
 ### UniFi Network API
 
-53 version(s) available:
+54 version(s) available:
 
+- [11.1.65](unifi-network/11.1.65.json)
 - [11.1.61](unifi-network/11.1.61.json)
 - [11.1.58](unifi-network/11.1.58.json)
 - [11.1.56](unifi-network/11.1.56.json)
@@ -126,7 +127,7 @@ This repository contains OpenAPI 3.1.0 specifications for UniFi Network and Prot
 
 ```
 unifi-network/
-  ├── 11.1.61.json
+  ├── 11.1.65.json
   └── ...
 unifi-protect/
   ├── 7.4.114.json
@@ -148,7 +149,7 @@ These OpenAPI specifications can be used to:
 pip install openapi-python-client
 
 # Generate Network API client
-openapi-python-client generate --path unifi-network/11.1.61.json --output-path unifi-network-client
+openapi-python-client generate --path unifi-network/11.1.65.json --output-path unifi-network-client
 
 # Generate Protect API client
 openapi-python-client generate --path unifi-protect/7.4.114.json --output-path unifi-protect-client
